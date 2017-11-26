@@ -2,7 +2,7 @@
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki"><b> Porchetta Wiki </b></a></li>
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Main-Server"> Main Server </a></li>
 <ul style="list-style-type:square">
-<li> http requests </li>
+<li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Http-Requests"> Http Requests </a></li>
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/AMQP-Queues"> AMQP Queues </a></li>
 </ul>
 </ul>
