@@ -13,6 +13,7 @@ DELETE and PUT are not supported.
 
 The Cookie name is `porkett`, follow the format
 
+ ```
 { 
     logged: ['social1','social2,...]
     social1:
@@ -20,7 +21,8 @@ The Cookie name is `porkett`, follow the format
         info about social1
     }
     ...
-}
+ }
+```
 
 In this way PorchettaSocial knows on which social networks users are logged and can update or delete informations about specific social media using the right field.
 
