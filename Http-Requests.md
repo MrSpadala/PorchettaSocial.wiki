@@ -9,3 +9,19 @@ This informations are saved as cookies in JSON format and deleted once users log
 
 DELETE and PUT are not supported. 
 
+## Cookies
+
+The Cookie name is `porkett`, follow the format
+
+{ 
+    logged: ['social1','social2,...]
+    social1:
+    {
+        info about social1
+    }
+    ...
+}
+
+In this way PorchettaSocial knows on which social networks users are logged and can update or delete informations about specific social media using the right field.
+
+
