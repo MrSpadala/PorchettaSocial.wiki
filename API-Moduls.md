@@ -36,9 +36,9 @@ Messages format: `msg_id | command | first_token | second_token | text/photo_des
 
 Where **command** should be 'upload_post' and tokens are obatined from cookies, if they're not found it means users are logged out and they need to log in and authroize us to post. While Twitter and Tumblr allow text posts, so their moduls work with just the first five parameters; Flickr doesn't support this, so it need all six parameters or 'title/photo_description' missing (just image post). 
 
-To know more about how we get **text/photo_description** and **photo_binary_file** : <a href=""> website </a>.  
+To know more about how we get **text/photo_description** and **photo_binary_file** : <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Website"> PorchettaSocial website </a>.  
 
-## Connections
+## Links
 
 * <a href="https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update"> Twitter API</a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Twitter/queue_twt.py"> Twitter's code to post </a>
 
