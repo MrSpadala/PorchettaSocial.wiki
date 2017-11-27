@@ -24,7 +24,7 @@ The **Endpoint Urls** are URLs (common format: http://website.dom/endpoint-for-A
 <img src="https://github.com/MrSpadala/PorchettaSocial/blob/master/oAuth_Procedure.jpg">
 </p>
 
-## Connections 
+## Links
 
 * <a href="https://developer.twitter.com/en/docs/basics/authentication/overview/oauth"> Twitter authentication </a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Twitter/twitter_authentication_websocket.py"> Twitter's code to authenticate </a>
 
