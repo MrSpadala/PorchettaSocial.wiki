@@ -35,7 +35,7 @@ The **msg_id** is the identifier of the request. The **api_id** is the identifie
 
 ## Connections
 
-* <a href=""> Keywords  </a>.
+* <a href=""> Keywords  </a>
 
 * <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/API-Moduls"> oAuth </a>
 
