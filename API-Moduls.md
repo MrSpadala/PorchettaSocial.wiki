@@ -38,7 +38,12 @@ Where **command** should be 'upload_post' and tokens are obatined from cookies, 
 
 To know more about how we get **text/photo_description** and **photo_binary_file** : <a href=""> website </a>.  
 
+## Connections
 
+* <a href="https://developer.twitter.com/en/docs/tweets/post-and-engage/api-reference/post-statuses-update"> Twitter API</a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Twitter/queue_twt.py"> Twitter's code to post </a>
 
+* <a href="https://www.tumblr.com/docs/en/api/v2#posts"> Tumblr API</a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Tumblr/queue_tmb.py"> Tumblr's code to post </a>
+
+* <a href="https://www.flickr.com/services/api/upload.api.html"> Flickr API</a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Flickr/queue_fkr.py"> Flickr's code to post </a>
 
 
