@@ -4,7 +4,7 @@
 <img src="https://github.com/MrSpadala/PorchettaSocial/blob/master/MainServer/res/page_screenshot.png">
 </p>
 
-As you can see our website allows you to log in on three different social newtork, you can log out whenever you want and retire our authorization to post with your account. Log in buttons are connected with API Moduls throught a websocket, that's the channel where all the authentication procedure happens (to know more about how authentication works look at <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/oAuth"> oAuth </a>).
+As you can see our website allows you to log in on three different social newtork, you can log out whenever you want and retire our authorization to post with your account. Log in buttons are connected with API Moduls throught a websocket, that's the channel where all the authentication procedure happens (to know more about how authentication works look <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/oAuth"> oAuth </a>).
 
 **Checkboxes** allow users to decide on which social they want to publish; they need to be logged in or it will be requested. They need to select at leas one social to post on. 
 
