@@ -5,4 +5,5 @@
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Http-Requests"> Http Requests </a></li>
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/AMQP-Queues"> AMQP Queues </a></li>
 </ul>
+<li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/API-Moduls"> API Moduls </a></li>
 </ul>
