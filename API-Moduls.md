@@ -22,13 +22,11 @@ API Moduls use the oAuth service to obtain `request_token` and `request_token_se
 
 This response is sent throught websocket with format: `api_id | auth | authroization_url | request_token | request_token_secret`. These are saved as Cookies by the Main Server.
 
-For further informations about oAuth services: <a href=""> oAuth </a>.
+For further informations about oAuth services: <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/oAuth"> oAuth </a>.
 
 ### Verify Pin Command
 
 This command requires following parameters: ` pin | request_token | request_token_secret ` and its response is in the following format: ` api_id | verify_pin | first_token | second_token`; these two tokens will be necessary during the upload od the posts, they granted we have your authorization to use your profile and post images/textes. 
-
-For further information about Verify Pin: <a href=""> oAuth </a>.
 
 ## Social Queue
 
