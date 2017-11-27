@@ -28,7 +28,7 @@ The **Endpoint Urls** are URLs (common format: http://website.dom/endpoint-for-A
 
 * <a href="https://developer.twitter.com/en/docs/basics/authentication/overview/oauth"> Twitter authentication </a>
 
-* < ahref="https://www.tumblr.com/docs/en/api/v2#auth"> Tumblr authentication </a>
+* <a href="https://www.tumblr.com/docs/en/api/v2#auth"> Tumblr authentication </a>
 
 * <a href="https://www.flickr.com/services/api/auth.oauth.html"> Flickr authentication </a>
 
