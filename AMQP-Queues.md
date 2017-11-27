@@ -33,7 +33,7 @@ Main Server receives response messages from all the API Moduls on the same queue
 
 The **msg_id** is the identifier of the request. The **api_id** is the identifier of the social the response is referred to (so that Main Server knows if the same post has been uploaded on each selected social media or not). **Command** is necessary to know which was the request and how to read following fields. The **error code** can be one between "exception occured", "image error" or "unknown command". 
 
-## Connections
+## Links
 
 * <a href=""> Keywords  </a>
 
