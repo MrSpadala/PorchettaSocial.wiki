@@ -35,9 +35,11 @@ The **msg_id** is the identifier of the request. The **api_id** is the identifie
 
 ## Connections
 
-For more information about queue definition and name: <a href=""> link al file di definizione nomi  </a>.
+* <a href=""> Keywords  </a>.
 
-For more information about token and token secret : <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/API-Moduls"> oAuth </a>.
+* <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/API-Moduls"> oAuth </a>
+
+* <a href="https://www.rabbitmq.com/getstarted.html"> RabbitMq </a>
 
 
 
