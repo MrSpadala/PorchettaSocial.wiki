@@ -26,10 +26,10 @@ The **Endpoint Urls** are URLs (common format: http://website.dom/endpoint-for-A
 
 ## Connections 
 
-* <a href="https://developer.twitter.com/en/docs/basics/authentication/overview/oauth"> Twitter authentication </a>
+* <a href="https://developer.twitter.com/en/docs/basics/authentication/overview/oauth"> Twitter authentication </a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Twitter/twitter_authentication_websocket.py"> Twitter's code to authenticate </a>
 
-* <a href="https://www.tumblr.com/docs/en/api/v2#auth"> Tumblr authentication </a>
+* <a href="https://www.tumblr.com/docs/en/api/v2#auth"> Tumblr authentication </a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Tumblr/tumblr_authentication_websocket.py"> Tumblr's code to authenticate </a>
 
-* <a href="https://www.flickr.com/services/api/auth.oauth.html"> Flickr authentication </a>
+* <a href="https://www.flickr.com/services/api/auth.oauth.html"> Flickr authentication </a> - <a href="https://github.com/MrSpadala/PorchettaSocial/blob/master/Flickr/flickr_authentication_websocket.py"> Flickr's code to authenticate </a>
 
 
