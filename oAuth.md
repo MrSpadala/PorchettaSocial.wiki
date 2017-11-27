@@ -14,7 +14,9 @@ oAuth needs:
 
 * Endpoint Urls
 
-**Consumer Key** and **Consumer Secret** are private keys PorchettaSocial owns after a registration to public API console. They identificate PorchettaSocial as the application that's asking permissions, so that social networks know who we are. The **Endpoint Urls** are URLs (common format: http://website.dom/endpoint-for-API) waiting for Http requests, in specified formats. 
+**Consumer Key** and **Consumer Secret** are private keys PorchettaSocial owns after a registration to public API console. They identificate PorchettaSocial as the application that's asking permissions, so that social networks know who we are. 
+
+The **Endpoint Urls** are URLs (common format: http://website.dom/endpoint-for-API) waiting for Http requests, in specified formats. 
 
 ## Authorization Procedure
 
