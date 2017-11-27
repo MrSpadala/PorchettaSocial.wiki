@@ -37,7 +37,7 @@ The **msg_id** is the identifier of the request. The **api_id** is the identifie
 
 For more information about queue definition and name: <a href=""> link al file di definizione nomi  </a>.
 
-For more information about token and token secret : <a href=""> link a Ouath di api moduls </a>.
+For more information about token and token secret : <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/API-Moduls"> oAuth </a>.
 
 
 
