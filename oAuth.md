@@ -20,8 +20,12 @@ The **Endpoint Urls** are URLs (common format: http://website.dom/endpoint-for-A
 
 ## Authorization Procedure
 
- da inserire immagine che spiega cche viaggi fanno i messaggi per avere sti token del cavolo
+<p align="center">
+<img src="https://github.com/MrSpadala/PorchettaSocial/blob/master/oAuth_Procedure.jpg">
+</p>
 
+## Connections 
 
+Da inserie qui le documentazioni per oauth 
 
 
