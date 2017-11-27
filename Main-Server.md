@@ -20,9 +20,12 @@ Messages from API Moduls to server have:
 
 ### Connections
 
-* Websocket
-* API Moduls
-* Client - html page
-* Message format
+* <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Http-Requests"> Http Requests </a>
+
+* <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/AMQP-Queues"> AMQP Queues </a>
+
+* <a href=""> html page -to do </a>
+
+* <a href="https://github.com/MrSpadala/PorchettaSocial/tree/master/MainServer"> Main Server's implementation </a>
 
 
