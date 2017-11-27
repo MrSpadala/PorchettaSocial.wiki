@@ -9,6 +9,8 @@ This informations are saved as cookies in JSON format and deleted once users log
 
 DELETE and PUT are not supported. 
 
+The website send text and image post throught POST http request.
+
 ## Cookies
 
 The Cookie name is `porkett`, follow the format
@@ -25,5 +27,9 @@ The Cookie name is `porkett`, follow the format
 ```
 
 In this way PorchettaSocial knows on which social networks users are logged and can update or delete informations about specific social media using the right field.
+
+### Links
+
++ <a href="">PorchettaSocial website - todo</a>
 
 
