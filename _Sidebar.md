@@ -6,4 +6,7 @@
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/AMQP-Queues"> AMQP Queues </a></li>
 </ul>
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/API-Moduls"> API Moduls </a></li>
+<ul style="list-type:square">
+<li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/oAuth"> oAuth </a></li>
+</ul>
 </ul>
