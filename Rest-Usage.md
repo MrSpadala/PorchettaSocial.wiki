@@ -9,8 +9,8 @@ all its redirects, while requests to `home/` get the home page or post to the se
 |------------------------------|--------|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | `auth/start/twitter`           | GET    | (url encoded) token1, token2              | Saves the request access token to the server,  this is the first step when granting access                                                                     |
 | `auth/landing/twitter`         | GET    | (url encoded) oauth_verifier, oauth_token | This is the OAuth redirect page after the  authorization of the user. It comes with oauth pin (oauth_verifier) and oauth_token (same as  token1 in auth/start) |
-| `auth/register_access/twitter` | POST   | (JSON) token1, token2                     | When authentication is complete it saves the access tokens to the user's cookie named 'porkett'                                                                |
-| `auth/logout`                 | GET    | none                                      | Logs out from all social networks by clearing 'porkett' cookie                                                                                                 |
+| `auth/access/twitter` | POST   | (JSON) token1, token2                     | When authentication is complete it saves the access tokens to the user's cookie named 'porkett'                                                                |
+| `auth/access`                 | DELETE    | none                                      | Logs out from all social networks by clearing 'porkett' cookie                                                                                                 |
 
 
  - Except for `auth/logout`, all URLs may end also with `/tumblr` or `/flickr`
