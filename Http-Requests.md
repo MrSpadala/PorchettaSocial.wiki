@@ -6,8 +6,9 @@ This informations are saved as cookies in JSON format and deleted once users log
 
 * GET is used to save temporary information: verify pin, request token and request token secret 
 * POST is used to save permanent information: token and token secret
+* DELETE is used to erase cookies when users log out
 
-DELETE and PUT are not supported. 
+PUT is not supported. 
 
 The website send text and image post throught POST http request.
 
