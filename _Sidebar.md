@@ -11,5 +11,5 @@
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/oAuth"> oAuth </a></li>
 </ul>
 <li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Website"> Website </a></li>
-<li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Rest-Usage"> Rest Usage / Exposed API >/a></li>
+<li><a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Rest-Usage"> Rest Usage / Exposed API </a></li>
 </ul>
