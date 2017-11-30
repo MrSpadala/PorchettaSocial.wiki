@@ -13,7 +13,7 @@ all its redirects, while requests to `home/` get the home page or post to the se
 | `auth/access`                 | DELETE    | none                                      | Logs out from all social networks by clearing 'porkett' cookie                                                                                                 |
 
 
- - Except for `auth/logout`, all URLs may end also with `/tumblr` or `/flickr`
+ - Except for `auth/access`, all URLs may end also with `/tumblr` or `/flickr`
  
 
 ## home
