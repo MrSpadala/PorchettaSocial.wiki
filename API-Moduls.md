@@ -34,7 +34,7 @@ This files handles the queue of the specific social media, so its responsable of
 
 Messages format: `msg_id | command | first_token | second_token | text/photo_description | photo_binary_file`.
 
-Where **command** should be 'upload_post' and tokens are obatined from cookies, if they're not found it means users are logged out and they need to log in and authroize us to post. While Twitter and Tumblr allow text posts, so their moduls work with just the first five parameters; Flickr doesn't support this, so it need all six parameters.. 
+Where **command** should be 'upload_post' and tokens are obatined from cookies, if they're not found it means users are logged out and they need to log in and authroize us to post. While Twitter and Tumblr allow text posts, so their moduls work with just the first five parameters; Flickr doesn't support this, so it need all six parameters.
 
 To know more about how we get **text/photo_description** and **photo_binary_file** : <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Website"> PorchettaSocial website </a>.  
 
