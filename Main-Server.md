@@ -24,7 +24,7 @@ Messages from API Moduls to server have:
 
 * <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/AMQP-Queues"> AMQP Queues </a>
 
-* <a href=""> html page -to do </a>
+* <a href="https://github.com/MrSpadala/PorchettaSocial/wiki/Website"> html page</a>
 
 * <a href="https://github.com/MrSpadala/PorchettaSocial/tree/master/MainServer"> Main Server's implementation </a>
 
