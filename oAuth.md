@@ -2,9 +2,9 @@
 
 oAuth is the protocol PorchettaSocial uses to grant protection of datas and informations about users when they grant us the authorization to post on their social. 
 
-Twitter and Tumblr use oAuth1Service, while Flickr uses oAuth2.
+All socials (Twitter, Tumblr and Flickr) use oAuth1Service.
 
-Differencies and technical informations can be found at: <a href="http://rauth.readthedocs.io/en/latest/api/#rauth.OAuth1Service"> Rauth Documentation </a>.
+Technical informations can be found at: <a href="http://rauth.readthedocs.io/en/latest/api/#rauth.OAuth1Service"> Rauth Documentation </a>.
 
 oAuth needs:
 
